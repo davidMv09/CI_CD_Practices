@@ -4,6 +4,7 @@ No hay base de datos: las tareas viven mientras el proceso esté en marcha.
 """
 
 TITULO_MAXIMO = 120
+import os
 
 
 class ErrorValidacion(ValueError):

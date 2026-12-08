@@ -25,9 +25,9 @@
 
 | Qué | Enlace |
 |---|---|
-| Repositorio en el tag `lab-ops` | https://github.com/<usuario>/api-tareas/tree/lab-ops |
-| Ejecución completa en verde, con el resumen y el artefacto de logs | <enlace a la ejecución> |
-| Ejecución detenida por un quality gate | <enlace a la ejecución> |
+| Repositorio en el tag `lab-ops` | https://github.com/davidMv09/CI_CD_Practices/releases/tag/lab-ops |
+| Ejecución completa en verde, con el resumen y el artefacto de logs | https://github.com/davidMv09/CI_CD_Practices/actions/runs/48186826129/job/147903967350?pr=22 |
+| Ejecución detenida por un quality gate | https://github.com/davidMv09/CI_CD_Practices/actions/runs/48186826129/job/147903967350?pr=22 |
 
 ## 2. Diagnóstico con logs (casos 1 a 3)
 

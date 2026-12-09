@@ -58,8 +58,8 @@ Permisos del `GITHUB_TOKEN` por job y por qué.
 |---|---|
 | Ejecución completa en verde (con aprobación de producción) | |
 | Imagen en GHCR con el tag del SHA | |
-| Ejecución con un fallo detenido por el pipeline | |
-| Ejecución del rollback | |
+| Ejecución con un fallo detenido por el pipeline | https://github.com/davidMv09/CI_CD_Practices/actions/runs/48186826129/job/147903967350 |
+| Ejecución del rollback | https://github.com/davidMv09/CI_CD_Practices/actions/runs/45906218114  |
 | Pull request de un cambio que recorrió todo el flujo | |
 
 ## 6. Fallos diagnosticados

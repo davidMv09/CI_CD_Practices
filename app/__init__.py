@@ -64,7 +64,7 @@ def create_app(config=None):
             return jsonify(error=str(error)), 400
         return jsonify(tarea), 201
 
-    return app
+    
 
     @app.patch("/tareas/<int:tarea_id>")
     def marcar_hecha(tarea_id):
@@ -74,3 +74,5 @@ def create_app(config=None):
         if tarea is None:
             return jsonify(error="Tarea no encontrada"), 404
         return jsonify(tarea)
+
+    return app
